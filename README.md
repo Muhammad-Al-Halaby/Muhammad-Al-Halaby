@@ -1,64 +1,17 @@
-# Hi there, I'm Muhammad Al-Halaby 👋
+# Muhammad Al-Halaby
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Muhammad-Al-Halaby.Muhammad-Al-Halaby&" alt="profile views" />
-  
-  [![LinkedIn](https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge)](https://www.linkedin.com/in/muhammad-al-halaby/)
-  [![Codeforces](https://img.shields.io/badge/Codeforces-Expert-%231F8ACB?style=for-the-badge&logo=codeforces)](https://codeforces.com/profile/MuhammadAl-Halaby)
-</div>
+Backend Engineer (SDE III) & Squad Lead | ICPC World Finalist
 
-## About Me
+Backend engineer (Python, GCP) with 3+ years of experience building real-time, event-driven systems. Based in Cairo. More about me at [malhalaby.com](https://malhalaby.com).
 
-ICPC World Finalist and Back-End Software Engineer with a passion for solving complex challenges and building scalable distributed systems.
+Python · SQL · C++ · FastAPI · MySQL · Bigtable · BigQuery · Pub/Sub · Kubernetes · Docker · Google Cloud
 
-Currently working at Noon, the region's leading e-commerce platform where I develop and maintain critical microservices for warehouse management systems.
+## Achievements
 
+- **2021 [ICPC World Finalist](https://icpc.global/ICPCID/JESTHSNB3SMK):** team ranked in the top 100 worldwide, 4th in the Africa & Arab region and 2nd in Egypt.
+- **Competitive programming:** ACPC 2020 bronze medal (9th regionally); IEEEXtreme 30th globally in 2021 and top 4 in Egypt 4 years running; [Codeforces Expert](https://codeforces.com/profile/MuhammadAl-Halaby).
+- **Community:** co-founded the [Al-Azhar ICPC Community](https://fb.me/AzharICPC) and led it for five years; coached an Egyptian Olympiad in Informatics gold medalist.
 
-- 🏆 **Competitive Programming Achievements:**
-  - ICPC World Finalist (Top 100 Worldwide)
-  - Africa and Arab Collegiate Programming Championship Bronze Medalist
-  - Expert rated on Codeforces
+## Contact
 
-- 💼 **Professional Focus:**
-  - Web Development
-  - Distributed Systems
-  - Cloud Infrastructure (GCP)
-  - Technical Mentorship
-
-## 🛠️ Tech Stack
-
-### Languages & Frameworks
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cpp" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java" />
-</div>
-
-### Infrastructure & Tools
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" alt="gcp" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql" />
-</div>
-
-## 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Muhammad-Al-Halaby&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph" />
-</div>
-
-## 📫 Let's Connect!
-
-I'm always open to interesting conversations and collaboration opportunities. Whether it's about software engineering, competitive programming, or mentorship, feel free to reach out!
-
-- 📧 Email: m.j.alhalaby@gmail.com
-- 💼 LinkedIn: [Muhammad-Al-Halaby](https://www.linkedin.com/in/muhammad-al-halaby/)
-- 🏆 Codeforces: [Expert Profile](https://codeforces.com/profile/MuhammadAl-Halaby)
-
----
-
-<div align="center">
-  <i>Let's build something amazing together!</i>
-</div>
+[malhalaby.com](https://malhalaby.com) · [LinkedIn](https://www.linkedin.com/in/muhammad-al-halaby/) · m.j.alhalaby@gmail.com
